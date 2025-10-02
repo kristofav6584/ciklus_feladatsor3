@@ -49,3 +49,13 @@ else
 {
     Console.WriteLine("Nincs 5-nél kisebb szám a listában.");
 }
+int db = 0;
+Console.Write("A 90-nél nagyobb számok: ");
+foreach (var i in lista)
+{
+    if (i > 90)
+    {
+        db++;
+        Console.Write(i + " ");
+    }
+}
