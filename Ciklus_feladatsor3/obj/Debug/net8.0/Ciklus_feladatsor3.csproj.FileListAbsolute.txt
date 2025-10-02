@@ -1,0 +1,14 @@
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\bin\Debug\net8.0\Ciklus_feladatsor3.exe
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\bin\Debug\net8.0\Ciklus_feladatsor3.deps.json
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\bin\Debug\net8.0\Ciklus_feladatsor3.runtimeconfig.json
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\bin\Debug\net8.0\Ciklus_feladatsor3.dll
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\bin\Debug\net8.0\Ciklus_feladatsor3.pdb
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.AssemblyInfoInputs.cache
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.AssemblyInfo.cs
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.csproj.CoreCompileInputs.cache
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.dll
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\refint\Ciklus_feladatsor3.dll
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.pdb
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.genruntimeconfig.cache
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\ref\Ciklus_feladatsor3.dll
