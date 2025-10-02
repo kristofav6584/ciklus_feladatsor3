@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ciklus_feladatsor3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9111c6009f0848d499f66ba5432aea4ecc44c47")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc8d78367bc1aee1d6d69ae92f1437f53f1a56e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ciklus_feladatsor3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ciklus_feladatsor3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

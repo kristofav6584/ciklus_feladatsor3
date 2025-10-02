@@ -32,6 +32,20 @@ foreach (var i in lista)
 }
 Console.WriteLine("A legkisebb szám: " + legkisebb);
 Console.WriteLine("A legnagyobb szám: " + max);
-
-
-
+bool otnelkisebb = false;
+foreach (var i in lista)
+{
+    if (i < 5)
+    {
+        otnelkisebb = true;
+        break;
+    }
+}
+if (otnelkisebb)
+{
+    Console.WriteLine("Van 5-nél kisebb szám a listában.");
+}
+else
+{
+    Console.WriteLine("Nincs 5-nél kisebb szám a listában.");
+}
