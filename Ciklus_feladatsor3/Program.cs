@@ -17,3 +17,21 @@ foreach (var i in lista)
 Console.WriteLine("A számok összege: " + osszeg);
 double atlag = osszeg / lista.Count;
 Console.WriteLine("A számok átlaga: " + atlag);
+int legkisebb = lista[0];
+int max = lista[0];
+foreach (var i in lista)
+{
+    if (i < legkisebb)
+    {
+        legkisebb = i;
+    }
+    if (i > max)
+    {
+        max = i;
+    }
+}
+Console.WriteLine("A legkisebb szám: " + legkisebb);
+Console.WriteLine("A legnagyobb szám: " + max);
+
+
+
