@@ -12,3 +12,4 @@ C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\n
 C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.pdb
 C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.genruntimeconfig.cache
 C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\ref\Ciklus_feladatsor3.dll
+C:\Users\kovacsk1\source\repos\Ciklus_feladatsor3\Ciklus_feladatsor3\obj\Debug\net8.0\Ciklus_feladatsor3.sourcelink.json

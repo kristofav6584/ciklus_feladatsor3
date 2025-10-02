@@ -9,3 +9,9 @@ foreach (var i in lista)
     Console.Write(i + " ");
 }
 Console.WriteLine(" ");
+int osszeg = 0;
+foreach (var i in lista)
+{
+    osszeg += i;
+}
+Console.WriteLine("A számok összege: " + osszeg);
