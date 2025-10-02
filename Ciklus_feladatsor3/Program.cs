@@ -15,3 +15,5 @@ foreach (var i in lista)
     osszeg += i;
 }
 Console.WriteLine("A számok összege: " + osszeg);
+double atlag = osszeg / lista.Count;
+Console.WriteLine("A számok átlaga: " + atlag);
